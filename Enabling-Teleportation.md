@@ -25,9 +25,13 @@ Check `Allow teleporting` for each car on your entry list:
 
 |Option||
 |---|---|
-|`/ABAH`|Allow only Color Changing|
-|`/ACA3`|Allow only Teleporting|
-|`/ADAn`|Allow Both|
+|`/ABAH`|Allow Color Changing|
+|`/ACA3`|Allow Teleporting|
+|`/ADAn`|Allow both Color Changing & Teleporting|
+|`/AAgf`|Force Headlights|
+|`/ABgP`|Force Headlights + allow Color Changeing|
+|`/ACg/`|Force Headlights + allow Teleporting|
+|`/ADgv`|Force Headlights + allow both Color Changing & Teleporting|
 
 ## Making you own Teleport Locations
 If you want make Teleport Locations yourself, either use Objects Inspector or [this app](https://gist.github.com/compujuckel/55f2b0ebb0593f62dca35d3b12075edc).  
