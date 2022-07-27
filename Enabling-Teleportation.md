@@ -34,7 +34,5 @@ Check `Allow teleporting` for each car on your entry list:
 |`/ADgv`|Force Headlights + allow both Color Changing & Teleporting|
 
 ## Making you own Teleport Locations
-If you want make Teleport Locations yourself, either use Objects Inspector or [this app](https://gist.github.com/compujuckel/55f2b0ebb0593f62dca35d3b12075edc).  
-Create the folder `apps/python/Tpfinder` in your AC installation and put `Tpfinder.py` in there, enable the app in CM and then open it ingame.  
-Points will be saved to the python log, e.g. `C:\Users\<Your Username>\Documents\Assetto Corsa\logs\py_log.txt` - headings might be broken until the app gets rewritten.   
+If you want make Teleport Locations yourself, either use the [official SRP teleports](https://discord.com/channels/890676433746268231/890676434245419031/937681626152980491) or make some yourself with Objects Inspector or [this app](https://www.racedepartment.com/downloads/comfy-map.52623/).
 **Having this app is NOT necessary to enable teleportation, it's only used to create your own TP locations.**
