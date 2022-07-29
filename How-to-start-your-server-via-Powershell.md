@@ -1,4 +1,3 @@
-# How to start your server via Powershell
 Does your server crash and exit without writing log?   
 Try running the server via Powershell to make troubleshooting easier!
 
