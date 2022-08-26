@@ -55,7 +55,7 @@ IgnoreConfigurationErrors:
   MissingTrackParams: true
 ```  
 **Please note that this will not fix getting kicked for checksum fails!  
-Either make sure you have the correct files on both server and client or remove the `surfaces.ini` from the `\content\tracks` and `\system\data\ folders to completely turn off track checksums**  
+Either make sure you have the correct files on both server and client or remove the `surfaces.ini` from the `\content\tracks` and `\system\data\` folders to completely turn off track checksums**  
 
 # No AI splines found. Please put at least one AI spline (fast_lane.ai) into
 This error means that you set `EnableAi: true` in `extra_cfg.yml` but haven't provided a AI spline in the correct location.  
