@@ -95,7 +95,7 @@ You're trying to run multiple server on the same ports. Either stop the server t
 The plugin in the error message is either spelt wrong in `extra_cfg.yml` or doesn't have all its files in the `\plugins\` folder.
 
 # OpenWeatherMap API key not set. Cannot enable live weather  
-To get your API key a free account on https://openweathermap.org/ is required.
+To get your API key a free account on https://openweathermap.org/ is required.  
 Read: https://github.com/compujuckel/AssettoServer/tree/master/LiveWeatherPlugin
 
 # AutoModerationPlugin: No lights kick does not work with missing track params
