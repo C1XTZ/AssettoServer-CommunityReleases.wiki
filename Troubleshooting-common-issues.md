@@ -1,7 +1,7 @@
 # Application window closes on start
 This ususally happens when the server crashes, it should always write to the latest log file in the `\logs` folder regardless.  
 If it doesn't write to the log or you want to keep the window after it crashes you can do the following:
-### Starting the server via PowerShell:
+### Starting the server via PowerShell
 **1. Navigate to the main folder of your server, **hold** shift and right click anywhere in the window then select `Open Powershell window here`**.  
 ![](https://i.imgur.com/uoRwiOc.png)  
 **2. Type `./AssettoServer.exe` and hit Enter.**  
