@@ -60,7 +60,7 @@ Either make sure you have the correct files on both server and client or remove 
 # No AI splines found. Please put at least one AI spline (fast_lane.ai) into
 This error means that you set `EnableAi: true` in `extra_cfg.yml` but haven't provided a AI spline in the correct location.  
 The error message also has the path the server is expecting you to put the file in it.  
-For example `C:\Desktop\AC Server 0.49\content\tracks\csp\shuto_revival_project_beta\ai\` should look like this:  
+For example `C:\Desktop\AC Server 0.49\content\tracks\shuto_revival_project_beta\ai\` should look like this:  
 ![](https://i.imgur.com/ZL3jExo.png)
 
 # Could not find a part of the path
