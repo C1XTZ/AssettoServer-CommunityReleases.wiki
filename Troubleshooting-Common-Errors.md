@@ -107,3 +107,7 @@ NoLightsKick:
   # Set to false to disable
   Enabled: false
 ```
+# Error trying to initialize SteamServer  
+You need to either install steam fully or download the steamclient dlls and manually put them into the server folder.  
+Read: https://wiki.facepunch.com/steamworks/Server_Library or click on "Owned" here: https://steamdb.info/app/1007/
+that will install the libraries in your local Steam folder.
