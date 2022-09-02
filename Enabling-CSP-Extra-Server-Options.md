@@ -73,7 +73,7 @@ The easiest way to get the ID for the CSP Version you're using is opening Conten
 [The Offical CSP Website](https://acstuff.ru/patch/) also has the ID's in the "Other Versions" sections if you need a ID for a version you don't have installed.
 ![](https://i.imgur.com/Upd4ZJl.png)
 
-## Making you own Teleport Locations
+# Making you own Teleport Locations
 You can use the Objects Inspector or the [comfy map app](https://www.racedepartment.com/downloads/comfy-map.52623/) to determine the coordinates and heading.  
 The formating is as follows:
 ```ini
