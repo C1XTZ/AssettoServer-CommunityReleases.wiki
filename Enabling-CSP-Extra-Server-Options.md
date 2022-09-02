@@ -21,7 +21,8 @@ Check `Allow teleporting` for each car on your entry list.
 * In `content/tracks` of your server, create a new folder called `csp`
 * Move your track folder into `content/tracks/csp`
 * In `server_cfg.ini` change the path of your track like this: `TRACK=csp/<CSPversionID>/../<trackname>`, for example `TRACK=csp/1937/../shuto_revival_project_beta`
-* In `data/surfaces.ini` of your track, change `SURFACE_0` to `CSPFACE_0` **!! ONLY CHANGE THIS ONE SURFACE, LEAVE THE OTHERS AS THEY ARE !!**
+* In `data/surfaces.ini` of your track, change `SURFACE_0` to `CSPFACE_0`  
+**!! ONLY CHANGE THIS ONE SURFACE, LEAVE THE OTHERS AS THEY ARE !!**
 * In your `entry_list.ini` add a option to the end of each skin, for example `SKIN=<skinname>/ADAn`
 
 # Enabling Color Changing
