@@ -8,7 +8,7 @@ If it doesn't write to the log or you want to keep the window after it crashes y
 ![](https://i.imgur.com/SDttDci.png)  
 **3. The window will now stay so reading any errors should be easy.**  
 ![](https://i.imgur.com/FcvxBV0.png)  
-To stop the server you can press `CNTRL + C` while typing `./AssettoServer.exe` again will start it. No need to close/reopen the window.
+To stop the server you can press `CTRL + C` while typing `./AssettoServer.exe` again will start it. No need to close/reopen the window.
 
 # You must install or update .NET to run this Application
 ![](https://i.imgur.com/wWRYxkH.png)  
