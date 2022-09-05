@@ -28,7 +28,6 @@ Keep in mind some ISP's and/or Router models do not allow Port forwarding.
 # Could not update lobby
 You can safely ignore this error. Kunos lobby updates are done every minute, if one of them fails it's not a big problem.
 
-
 # No data.acd found for X
 This error will be shown when `data.acd` cannot be found in the `\content\cars` folder for one or more cars. A checksum for `data.acd` is required to prevent people from cheating by modifying their car data.
 
@@ -76,13 +75,13 @@ One is that you didn't assign cars as AI via the `entry_list.ini` (Read: https:/
 Another common mistake is not setting `MAX_CLIENTS:` in `server_cfg.ini` high enough.
 
 # Value cannot be null. (Parameter 'path')
-This should only the first time you start a fresh server. If it doesn't go away remove `Path:` in your `extra_cfg.yml`.
+This should only happen the first time you start a new server. If it doesn't go away remove `Path:` at the bottom of your `extra_cfg.yml`.
 
 # YamlDotNet.Core.YamlException: Exception during deserialization
 This is a syntax error in the `extra_cfg.yml`.  
-Could be missing configuration values, a typo in a variable or a space somewhere it shouldn't be.  
+It could be missing configuration values, a typo in a variable or a space somewhere it shouldn't be.  
 If you copy pasted something make sure you copied everything (for example the `---` for plugin configs are not optional) and pasted it in the correct spot.  
-If you really have no clue what you did wrong you can always delete the `extra_cfg.yml` and generate a new one by starting the server once.
+If you really have no clue what you did wrong you can always delete the `extra_cfg.yml` and generate a new one by starting the server.
 
 # IniParser.Exceptions.ParsingException: Unknown file format
 This is a syntax error in the `entry_list.ini` or `server_cfg.ini`. It should also give you a hint as to what line has the error on.  
