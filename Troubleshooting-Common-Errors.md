@@ -29,7 +29,7 @@ Keep in mind some ISP's and/or Router models do not allow Port forwarding.
 You can safely ignore this error. Kunos lobby updates are done every minute, if one of them fails it's not a big problem.
 
 
-# No data.acd found
+# No data.acd found for X
 This error will be shown when `data.acd` cannot be found in the `\content\cars` folder for one or more cars. A checksum for `data.acd` is required to prevent people from cheating by modifying their car data.
 
 If you want to allow players to modify their car data or ignore this warning you can do so by setting this in extra_cfg.yml:
@@ -40,7 +40,7 @@ IgnoreConfigurationErrors:
 **Please note that this will not fix getting kicked for checksum fails!  
 Either make sure you have the correct files on both server and client or remove the `data.acd` from every `\content\cars` folder to completely turn off car checksums** 
 
-# No track params found
+# No track params found for X
 AssettoServer uses track coordinates and time zone for some features like live weather. At first server startup a list of known track params will be downloaded from here: https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/data_track_params.ini.
 When there is no entry in this file for your map this error will be shown. This should be fixed by creating a Pull Request on the linked repository and then forcing AssettoServer to redownload this file by deleting `cfg\data_track_params.ini` after the Request has been merged.
 
@@ -63,10 +63,10 @@ The error message also has the path the server is expecting you to put the file 
 For example `C:\Desktop\AC Server 0.49\content\tracks\shuto_revival_project_beta\ai\` should look like this:  
 ![](https://i.imgur.com/ZL3jExo.png)
 
-# Could not find a part of the path
+# Could not find a part of the path for X
 Same as the No AI spline found error above.
 
-# Mismatched AI spline, AI spline is for track
+# Mismatched AI spline, AI spline is for track X
 This means you're using a AI spline that is not made for the track you're currently using.  
 Double check that you downloaded a spline that is compatible with your current track.
 
