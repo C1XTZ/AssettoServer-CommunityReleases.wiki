@@ -25,6 +25,17 @@ Check `Allow teleporting` for each car on your entry list.
 **!! ONLY CHANGE THIS ONE SURFACE, LEAVE THE OTHERS AS THEY ARE !!**
 * In your `entry_list.ini` add a option to the end of each skin, for example `SKIN=<skinname>/ADAn`
 
+# Making your own Teleport Locations
+You can use the Objects Inspector or the [comfy map app](https://www.racedepartment.com/downloads/comfy-map.52623/) to determine the coordinates and heading.  
+The formating is as follows:
+```ini
+POINT_0 = Name               ; destination name
+POINT_0_GROUP = Group Name   ; optional group
+POINT_0_POS = X, Y, Z        ; coordinates
+POINT_0_HEADING = 0          ; heading angle in degrees
+```  
+**Having this app is NOT necessary to enable teleportation**
+
 # Enabling Color Changing
 To change colors, you have to use **ONLY ONE** of these two options:
 ```ini
@@ -73,14 +84,3 @@ The easiest way to get the ID for the CSP Version you're using is opening Conten
 
 [The Offical CSP Website](https://acstuff.ru/patch/) also has the ID's in the "Other Versions" sections if you need a ID for a version you don't have installed.
 ![](https://i.imgur.com/Upd4ZJl.png)
-
-# Making you own Teleport Locations
-You can use the Objects Inspector or the [comfy map app](https://www.racedepartment.com/downloads/comfy-map.52623/) to determine the coordinates and heading.  
-The formating is as follows:
-```ini
-POINT_0 = Name               ; destination name
-POINT_0_GROUP = Group Name   ; optional group
-POINT_0_POS = X, Y, Z        ; coordinates
-POINT_0_HEADING = 0          ; heading angle in degrees
-```  
-**Having this app is NOT necessary to enable teleportation**
