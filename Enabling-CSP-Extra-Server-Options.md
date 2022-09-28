@@ -64,6 +64,42 @@ SPEED_KMH = 80
 ```  
 `KEEP_COLLISIONS` will either activate (`1`) or deactivate (`0`) collisions between cars in the pits. `SPEED_KMH` Should be self explanatory, the default is `80`.
 
+# Setting up Install Missing Content 
+It's possible to allow people to download missing content like tracks and cars in Content Manager directly.   
+![](https://i.imgur.com/HfLjm64.png)  
+Keep in mind that you will need to upload these files somewhere as they aren't downloaded via the content folder on your AssettoServer.
+
+### With Content Manager
+* Navigate to the "Details" Tab in your Server preset.
+* In the `Share Mode` tab select "Download URL" and paste the direct download link into the `Download from` field.
+* Leave `Version Required` as it is since CM will autofill these for you, then save and start the server.
+
+![](https://i.imgur.com/TN1XGgZ.png)
+### Without Content Manager
+* Navigate to the `cfg` folder of your server.
+* Create a `cm_content` folder and in that folder a file named `content.json`.
+* In `content.json` you can now configure download links like so:
+```json
+{
+  "cars": {
+    "car_one": {
+      "url": "download url here",
+      "version": "version here"
+    },
+    "car_two": {
+      "url": "download url here",
+      "version": "version here"
+    }
+  },
+  "track": {
+    "url": "download url here",
+    "version": "version here"
+  }
+}
+```
+* The `version` version has to match the version shown in the `Author` field in the content tab of the car/track.
+![](https://i.imgur.com/eKKVEND.png)
+
 # CSP Entry list Codes 
 |Code|Option|
 |---|---|
