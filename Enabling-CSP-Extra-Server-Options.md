@@ -53,7 +53,7 @@ All you have to add is:
 ALLOW_WRONG_WAY = 1 
 ```  
 If you get teleported back to pits, you need to remove or rename the `fast_lane.aip` for the track in your own local gamefiles.  
-By default: `C:\Program Files (x86)\C:\Steam\steamapps\common\assettocorsa\content\tracks\<trackname>`.  
+By default: `C:\Program Files (x86)\Steam\steamapps\common\assettocorsa\content\tracks\<trackname>`.  
 
 # Adjusting Pit Speed & Collisions
 There are more options available [here](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options#pit-speed-limiter-settings) but in the context of a free roam traffic server only two options make sense to use:
