@@ -82,11 +82,11 @@ Keep in mind that you will need to upload these files somewhere as they aren't d
 ```json
 {
   "cars": {
-    "car_one": {
+    "car_name_here": {
       "url": "download url here",
       "version": "version here"
     },
-    "car_two": {
+    "car_name_two": {
       "url": "download url here",
       "version": "version here"
     }
