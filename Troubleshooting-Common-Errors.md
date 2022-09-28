@@ -98,7 +98,7 @@ To get your API key a free account on https://openweathermap.org/ is required.
 Read: https://github.com/compujuckel/AssettoServer/tree/master/LiveWeatherPlugin
 
 # AutoModerationPlugin: No lights kick does not work with missing track params
-Either fix your `data_track_params.ini` See [#No track params found](https://github.com/C1XTZ/AssettoServer-CommunityReleases/wiki/Troubleshooting-common-issues#no-track-params-found)  
+Either fix your `data_track_params.ini` See [#No track params found](https://github.com/C1XTZ/AssettoServer-CommunityReleases/wiki/Troubleshooting-Common-Errors#no-track-params-found)  
 or set the following to `false` in the `extra_cfg.yml`.
 ```yml
 # Kick players driving without lights during the night
