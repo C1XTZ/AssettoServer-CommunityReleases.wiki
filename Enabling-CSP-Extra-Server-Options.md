@@ -67,7 +67,7 @@ SPEED_KMH = 80
 # Setting up Install Missing Content 
 It's possible to allow people to download missing content like tracks and cars in Content Manager directly.   
 ![](https://i.imgur.com/HfLjm64.png)  
-Keep in mind that you will need to upload these files somewhere as they aren't downloaded via the content folder on your AssettoServer.
+Keep in mind that you will need to upload these files somewhere as they aren't downloaded via AssettoServer directly.
 
 ### With Content Manager
 * Navigate to the "Details" Tab in your Server preset.
