@@ -1,7 +1,7 @@
 **Read [this CSP wiki page](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options) carefully. Everything you want to add goes into the `csp_extra_options.ini`   
 If the file doesn't exist yet, create it yourself. For example:**  
 ![](https://i.imgur.com/oxp4a21.png)    
-Place the file in the `/cfg` folder of your server. If you're running your server via Content Manager, click the `Folder` button and place it there instead.   
+Place the file in the `cfg` folder of your server. If you're running your server via Content Manager, click the `Folder` button and place it there instead.   
 
 # Enabling Teleportation
 For teleporting, two other things have to be done:
@@ -11,7 +11,7 @@ For teleporting, two other things have to be done:
 Depending on if you have the full version of Content Manager or not, there are two different ways to accomplish this:
 
 ### With Content Manager (Full Version needed)
-In the `Main` tab of your server check `Require CSP to Join` and type the desired CSP version ID or click on `Autofill`.  
+In the `Main` tab of your server check `Require CSP to Join` and type the desired CSP version ID or click on `Autofill` to autofill the version you are currently using.  
 ![](https://i.imgur.com/HxAVvsd.png) 
 
 Check `Allow teleporting` for each car on your entry list.  
@@ -62,7 +62,7 @@ There are more options available [here](https://github.com/ac-custom-shaders-pat
 KEEP_COLLISIONS = 0
 SPEED_KMH = 80
 ```  
-`KEEP_COLLISIONS` will either activate (`1`) or deactivate (`0`) collisions between cars in the pits. `SPEED_KMH` Should be self explanatory, the default is `80`.
+`KEEP_COLLISIONS` will either activate (`1`) or deactivate (`0`) collisions between cars in the pits. `SPEED_KMH` should be self explanatory, the default is `80`.
 
 # Setting up Install Missing Content 
 It's possible to allow people to download missing content like tracks and cars in Content Manager directly.   
@@ -70,7 +70,7 @@ It's possible to allow people to download missing content like tracks and cars i
 Keep in mind that you will need to upload these files somewhere as they aren't downloaded via AssettoServer directly.
 
 ### With Content Manager
-* Navigate to the "Details" Tab in your Server preset.
+* Navigate to the `Details` Tab in your Server preset.
 * In the `Share Mode` tab select "Download URL" and paste the direct download link into the `Download from` field.
 * Leave `Version Required` as it is since CM will autofill these for you, then save and start the server.
 
@@ -112,11 +112,11 @@ Keep in mind that you will need to upload these files somewhere as they aren't d
 |`/ADgv`|Force Headlights + allow both Color Changing & Teleporting|  
 
 This is **NOT** a full list of all codes and options available, just a collection of the most useful ones.
-These tweaks are stored in skin IDs in “entry_list.ini”. Just use a slash and then base64-encode a structure with first byte for the version, second byte for the actual values and third byte acting like a checksum. [Here is how it’s done by Content Manager](https://github.com/gro-ove/actools/blob/master/AcManager.Tools/Objects/ServerDriverCspOptions.cs#L123).  
+These tweaks are stored in skin IDs in `entry_list.ini`. Just use a slash and then base64-encode a structure with first byte for the version, second byte for the actual values and third byte acting like a checksum. [Here is how it’s done by Content Manager](https://github.com/gro-ove/actools/blob/master/AcManager.Tools/Objects/ServerDriverCspOptions.cs#L123).  
 
-# CSP Version ID's
+# CSP Version IDs
 The easiest way to get the ID for the CSP Version you're using is opening Content Manager and navigating to `Settings > Custom Shaders Patch > About & Updates` and then reading the "Currently Active" Shaders Patch Version ID.  
 ![](https://i.imgur.com/lKOfMSR.png)
 
-[The Offical CSP Website](https://acstuff.ru/patch/) also has the ID's in the "Other Versions" sections if you need a ID for a version you don't have installed.
+[The Offical CSP Website](https://acstuff.ru/patch/) also has the IDs in the `Other Versions` sections if you need a ID for a version you don't have installed.
 ![](https://i.imgur.com/Upd4ZJl.png)
